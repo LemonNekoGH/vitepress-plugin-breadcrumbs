@@ -1,3 +1,6 @@
+> [!WARNING]
+> This project has been archived and is no longer maintained. Replace it with [@nolebase/vitepress-plugin-breadcrumbs](https://www.npmjs.com/package/@nolebase/vitepress-plugin-breadcrumbs).
+
 # @lemonneko/vitepress-plugin-breadcrumbs
 
 A simple vitepress plugin to generate breadcrumbs for every pages.
